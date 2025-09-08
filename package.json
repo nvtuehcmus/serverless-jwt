@@ -1,0 +1,41 @@
+{
+  "name": "serverless-jwt",
+  "version": "1.0.0",
+  "description": "A lightweight, zero-dependency JWT library designed for simplicity and portability. Built to work seamlessly across all serverless environments — including Cloudflare Workers, AWS Lambda, Vercel, and more — it provides a fast, minimal, and standards-compliant way to sign and verify JSON Web Tokens without unnecessary overhead.",
+  "type": "module",
+  "exports": "./index.js",
+  "types": "index.d.ts",
+  "engine": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc & esbuild --bundle --target=esnext --platform=neutral --outfile=index.js src/index.ts & wait",
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nvtuehcmus/serverless-jwt.git"
+  },
+  "keywords": [
+    "jwt",
+    "token",
+    "cloudflare",
+    "worker",
+    "cloudflare-worker",
+    "serverless",
+    "lamda"
+  ],
+  "author": "Tue Nguyen",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/nvtuehcmus/serverless-jwt/issues"
+  },
+  "homepage": "https://github.com/nvtuehcmus/serverless-jwt#readme",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250525.0",
+    "@edge-runtime/vm": "^5.0.0",
+    "esbuild": "^0.25.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}
